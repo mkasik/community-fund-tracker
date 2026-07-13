@@ -22,7 +22,7 @@ A self-hosted donation and expense tracker for community funds (mosque committee
 
 ## Architecture
 
-Same flat-file, framework-free pattern as this author's other tools ([Asset Manager](https://github.com/mkasik/asset-manager), [Pond Manager](https://github.com/mkasik/pond-manager)): pages render server-side PHP and talk to `/ajax/*.php` endpoints for mutations. Each AJAX endpoint accepts a POST JSON body and returns a `{ success, message, data }` envelope. Create/edit happens in Bootstrap modals — no separate create/edit pages.
+A flat-file, framework-free PHP structure: pages render server-side PHP and talk to `/ajax/*.php` endpoints for mutations. Each AJAX endpoint accepts a POST JSON body and returns a `{ success, message, data }` envelope. Create/edit happens in Bootstrap modals — no separate create/edit pages.
 
 ```
 ├── ajax/            # JSON API endpoints (funds, donations, expenses, users)
